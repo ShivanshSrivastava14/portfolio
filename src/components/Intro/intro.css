@@ -1,0 +1,95 @@
+#intro{
+
+height: calc(100vh - 4rem);
+width: 100vw;
+max-width: 75rem;
+margin: 0 auto;
+overflow: hidden;
+position: relative;
+}
+
+.PP{
+position: absolute;
+top: -1rem;
+right: 0;
+z-index: -1;
+object-fit: cover;
+left: default;
+
+
+}
+
+.introContent{
+
+    height: 100vh;
+    width: 100vw;
+    color:white;
+    padding: 6rem;
+    font-size: 3rem;
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hello{
+    
+    font-size: 1.5rem;
+    font-weight: 200;
+   
+
+    
+}
+
+.introname{
+    color: #FFD600;
+    
+}
+
+.txt{
+    font-size: medium;
+font-weight: 200;
+letter-spacing: 1px;
+}
+
+.btn{
+       padding: 0.5rem 1rem;
+    border: none;
+    color: black;
+    background-color:white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-radius: 2rem;}
+
+.hireMeIcon{
+
+    width: 1.5rem;
+        height: 1.5rem;
+        object-fit: cover;
+    
+    }
+
+   
+    @media screen and (max-width:840px) {
+    .PP {
+        right: -10vw
+    }
+    .introContent {
+        font-size: 10vw;
+    }
+    .hello {
+        font-size: 4.5vw;
+    }
+    
+}
+
+@media screen and (max-width:480px) {
+    .PP {
+        right: -20vw
+    }
+}
+
+
+
